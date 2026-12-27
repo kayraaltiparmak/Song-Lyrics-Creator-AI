@@ -34,3 +34,8 @@ experiments/
 .DS_Store
 Thumbs.db
 
+
+/.env.example
+/baseline_generate.py
+/download_model.py
+/project_config.json
