@@ -1,0 +1,36 @@
+# Yerel Python ortamı ve kurulu paketler
+.venv/
+venv/
+.web_packages/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Model ağırlıkları ve checkpoint dosyaları
+models/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Yerel veri, deney çıktıları ve kişisel teslim raporları
+data/
+reports/
+experiments/
+*.log
+
+# Gizli ayarlar; boş örnek dosyası paylaşılabilir
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Bilgisayara özel editör ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

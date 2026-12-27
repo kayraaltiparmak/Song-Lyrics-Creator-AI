@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arabesk · Söz Atölyesi</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/speech.js" defer></script>
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="/">arabesk<span>·</span></a><span class="header-note">Söz Atölyesi</span></header>
+<main>
+<section class="intro"><p class="eyebrow">Kelimeler senden, devamı modelden.</p><h1>Bir başlangıç.<br>İçinden geçen<br> <em>dört dize.</em></h1><p class="description">Bir duyguyu birkaç kelimeyle başlat.<br>Arabesk kıtan burada şekillensin.</p><div class="status"><span id="dot"></span><span id="modelStatus" role="status">Model yükleniyor…</span></div></section>
+<section class="workspace">
+<form id="form"><label for="prefix">Nereden başlasın?</label><div class="input-wrap"><input id="prefix" name="prefix" placeholder="Bu gece" maxlength="120" autocomplete="off" required aria-describedby="inputNote"><button id="generate" disabled>Söz üret <span aria-hidden="true">↗</span></button></div><p id="inputNote" class="hint">Kıtanın ilk kelimelerini yaz.</p></form>
+<div class="paper"><div class="paper-top"><span>KITAN</span><span class="ornament" aria-hidden="true">✦</span></div><div id="empty"><p>Henüz söylenmemiş<br>bir şeyler var.</p><span>Başlangıcını yaz ve söz üret.</span></div><div id="poem" hidden></div><div class="paper-bottom"><span class="short-rule"></span><span>Dört dize, bir duygu.</span></div></div>
+<div id="actions" hidden><div class="buttons"><button id="again" type="button">Yeniden üret</button><button id="copy" type="button">Kopyala</button><button id="speak" type="button" class="accent">Sesli oku</button><button id="stop" type="button" disabled>Durdur</button></div>
+<div class="voice-picker"><label for="voice">Okuma sesi</label><select id="voice" aria-describedby="voiceNote"></select><p class="hint" id="voiceNote" role="status">Ses listesi yükleniyor…</p></div></div>
+<p id="feedback" role="status" aria-live="polite"></p></section>
+</main>
+<footer><span>Türkçe arabesk söz üretimi</span><span>Model çıktılarında dil ve anlam hataları olabilir.</span></footer>
+</body></html>
+
+

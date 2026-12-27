@@ -1,0 +1,5 @@
+{
+  "model_dir": "C:\\Users\\Kayra\\Documents\\PROJELERIM\\finetune\\models\\Qwen3-1.7B-70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "train_data": "data/arab_train.jsonl",
+  "dev_data": "data/arab_dev.jsonl"
+}
